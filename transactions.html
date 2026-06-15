@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet - Últimos Movimientos</title>
+
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <style>
+        body{
+            background:#f5f7fa;
+        }
+
+        .container{
+            max-width:700px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-primary">
+    <span class="navbar-brand mx-auto">
+        💳 Mi Wallet Digital
+    </span>
+</nav>
+
+<div class="container">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-info text-white">
+            Últimos Movimientos
+        </div>
+
+        <div class="card-body">
+
+            <div class="form-group">
+
+                <label>Filtrar movimientos</label>
+
+                <select
+                    id="filterType"
+                    class="form-control">
+
+                    <option value="todos">
+                        Todos
+                    </option>
+
+                    <option value="deposito">
+                        Depósitos
+                    </option>
+
+                    <option value="transferencia">
+                        Transferencias
+                    </option>
+
+                </select>
+
+            </div>
+
+            <hr>
+
+            <ul
+                id="movementsList"
+                class="list-group">
+
+            </ul>
+
+            <br>
+
+            <a href="menu.html"
+               class="btn btn-primary btn-block">
+
+                Volver al Menú Principal
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

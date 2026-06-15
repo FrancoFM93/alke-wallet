@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet - Menú Principal</title>
+
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <style>
+        body{
+            background:#f5f7fa;
+        }
+
+        .container{
+            max-width:600px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-primary">
+    <span class="navbar-brand mx-auto">
+        💳 Mi Wallet Digital
+    </span>
+</nav>
+
+<div class="container">
+
+    <h2 class="text-center mb-4">
+        Menú Principal
+    </h2>
+
+    <div class="card text-center shadow mb-4">
+
+        <div class="card-header">
+            Saldo Disponible
+        </div>
+
+        <div class="card-body">
+
+            <h1
+                id="saldo"
+                class="text-success">
+
+                $60.000
+
+            </h1>
+
+        </div>
+
+    </div>
+
+    <div id="alert-container"></div>
+
+    <button
+        id="btnDepositar"
+        class="btn btn-success btn-lg btn-block mb-3">
+
+        💰 Depositar
+
+    </button>
+
+    <button
+        id="btnEnviar"
+        class="btn btn-warning btn-lg btn-block mb-3">
+
+        💸 Enviar Dinero
+
+    </button>
+
+    <button
+        id="btnMovimientos"
+        class="btn btn-info btn-lg btn-block">
+
+        📋 Últimos Movimientos
+
+    </button>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

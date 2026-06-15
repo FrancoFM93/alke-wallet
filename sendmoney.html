@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet - Enviar Dinero</title>
+
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <style>
+        body{
+            background:#f5f7fa;
+        }
+
+        .container{
+            max-width:600px;
+            margin-top:30px;
+        }
+
+        .contact-selected{
+            background:#d4edda;
+            border:1px solid #28a745;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-primary">
+    <span class="navbar-brand mx-auto">
+        💳 Mi Wallet Digital
+    </span>
+</nav>
+
+<div class="container">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-warning">
+            Enviar Dinero
+        </div>
+
+        <div class="card-body">
+
+            <div id="alert-container"></div>
+
+            <div class="form-group">
+
+                <label>Buscar contacto</label>
+
+                <input
+                    type="text"
+                    id="searchContact"
+                    class="form-control"
+                    placeholder="Nombre o alias">
+
+            </div>
+
+            <button
+                type="button"
+                id="searchBtn"
+                class="btn btn-primary btn-block">
+
+                Buscar
+
+            </button>
+
+            <div
+                id="contactList"
+                class="mt-3">
+            </div>
+
+            <hr>
+
+            <div class="form-group">
+
+                <label>Monto a enviar</label>
+
+                <input
+                    type="number"
+                    id="sendAmount"
+                    class="form-control"
+                    placeholder="Ingrese el monto">
+
+            </div>
+
+            <button
+                id="sendMoneyBtn"
+                class="btn btn-warning btn-block"
+                style="display:none;">
+
+                Enviar Dinero
+
+            </button>
+
+            <div
+                id="sendMessage"
+                class="mt-3">
+            </div>
+
+            <hr>
+
+            <button
+                class="btn btn-success btn-block"
+                data-toggle="modal"
+                data-target="#contactModal">
+
+                Agregar nuevo contacto
+
+            </button>
+
+            <hr>
+
+            <a href="menu.html"
+               class="btn btn-secondary btn-block">
+
+                Volver al Menú Principal
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- MODAL -->
+
+<div class="modal fade" id="contactModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Nuevo Contacto
+                </h5>
+
+                <button
+                    type="button"
+                    class="close"
+                    data-dismiss="modal">
+
+                    &times;
+
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="form-group">
+
+                    <label>Nombre y Apellido</label>
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        class="form-control">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>CBU</label>
+
+                    <input
+                        type="text"
+                        id="contactCbu"
+                        class="form-control">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Alias</label>
+
+                    <input
+                        type="text"
+                        id="contactAlias"
+                        class="form-control">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Banco</label>
+
+                    <input
+                        type="text"
+                        id="contactBank"
+                        class="form-control">
+
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button
+                    id="saveContact"
+                    class="btn btn-success">
+
+                    Guardar
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
